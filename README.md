@@ -1,6 +1,6 @@
 # First_demo
-<br>
-this is my first demo<br>
+
+this is my first demo
 
 
-this is my 3rd demo
+this is my 2ND demo
